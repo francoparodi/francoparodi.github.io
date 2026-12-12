@@ -38,7 +38,7 @@
         "exp3.date": "February 2002 \u2014 February 2004",
         "exp3.role": "Software analyst and developer",
         "exp3.meta": "Freelance \u00b7 Milan",
-        "exp4.date": "January 1998 \u2014 January 2002",
+        "exp4.date": "January 2000 \u2014 January 2002",
         "exp4.role": "Software analyst and developer",
         "exp4.meta": "Freelance \u00b7 Milan",
 
