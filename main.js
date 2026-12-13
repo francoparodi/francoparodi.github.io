@@ -330,7 +330,7 @@
         }
     }
 
-    window.setTimeout(step, 3000);
+    window.setTimeout(step, 1200);
 })();
 
 (function () {
