@@ -17,7 +17,7 @@
 
         "about.title": "About",
         "about.p1": "I am <span class='highlight'>Franco</span>, an Analyst and Full Stack Developer with solid experience in developing desktop and web applications.<br>Along the way I have explored a variety of technologies, from enterprise software to modern web applications, up to artificial intelligence and the world of embedded systems, IoT and the interaction between software and the physical world.",
-        "about.p2": "Curious by nature, collaborative by conviction and always focused on innovation, I love to experiment, explore new technologies and turn ideas into concrete solutions.",
+        "about.p2": "Curious by nature, collaborative and always focused on innovation, I love to experiment, explore new technologies and turn ideas into concrete solutions.",
 
         "skills.title": "Skills",
         "skills.languages": "Languages &amp; Frameworks",
